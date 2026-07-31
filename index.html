@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Portofolio - Yostiar Aminudin</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ================= SECTION FILTER PROYEK ================= -->
+  <section id="portfolio">
+    <h2>Portofolio Proyek</h2>
+
+    <!-- Tombol Kategori Filter -->
+    <div class="filter-buttons">
+      <button class="btn-filter active" data-category="all">Semua</button>
+      <button class="btn-filter" data-category="web">Web Dev</button>
+      <button class="btn-filter" data-category="iot">Jaringan / IoT</button>
+      <button class="btn-filter" data-category="design">Design / Animation</button>
+    </div>
+
+    <!-- Daftar Proyek -->
+    <div class="project-container">
+      <div class="project-card" data-category="web">
+        <h3>Sistem SIPEKAM</h3>
+        <p>Sistem Pengembangan Karier Mahasiswa berbasis Web.</p>
+      </div>
+
+      <div class="project-card" data-category="iot">
+        <h3>ESP32 OLED Tracker</h3>
+        <p>Proyek IoT menggunakan mikrokontroler ESP32.</p>
+      </div>
+
+      <div class="project-card" data-category="design">
+        <h3>Logo Animation & Nobori Flag</h3>
+        <p>Desain grafis dan animasi logo untuk klien.</p>
+      </div>
+
+      <div class="project-card" data-category="web">
+        <h3>Website Portofolio</h3>
+        <p>Pengembangan website interaktif dengan HTML, CSS, dan JS.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SECTION HUBUNGI SAYA ================= -->
+  <section id="contact">
+    <h2>Hubungi Saya</h2>
+
+    <form id="contactForm">
+      <div class="form-group">
+        <label for="nama">Nama:</label>
+        <input type="text" id="nama" name="nama" placeholder="Masukkan nama Anda...">
+      </div>
+
+      <div class="form-group">
+        <label for="pesan">Pesan:</label>
+        <textarea id="pesan" name="pesan" placeholder="Tuliskan pesan Anda..."></textarea>
+      </div>
+
+      <!-- Tempat menampilkan pesan peringatan warna merah -->
+      <p id="errorMessage" style="color: red; display: none; font-weight: bold;"></p>
+
+      <button type="submit" id="btnKirim">Kirim Pesan</button>
+    </form>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
